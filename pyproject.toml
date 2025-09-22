@@ -29,6 +29,7 @@ dependencies = [
     "lightgbm>=4.6.0",
     "kaggle==1.5.16",
     "tifffile>=2025.5.10",
+    "scikit-image>=0.25.2",
 ]
 
 [tool.uv.sources]
